@@ -3,4 +3,4 @@ Coding challenges are set in the planet of Lengaburu. After the recent Falicorni
 
 King Shan has received intelligence that Al Falcone is hiding in one of six neighbouring planets. In this problem you need to build a UI through which King Shan can choose the planets to search, and the vehicles to use in Finding Falcone. See more details on planets & vehicles.
 
-![Planets and vehicles](planets-vehicles.jpg)
+![Planets and vehicles](https://github.com/be-nazil/FindFalcone/blob/f8dc8a69ada5e0218c874819b4d385d3c588a0cb/planets-vehicles.jpg)
